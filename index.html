@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Paper Trail — an academic work studio</title>
-<meta name="description" content="An academic work studio — from the first note to the proofs. Write papers, books and talks; assemble what each journal asks for; know where every submission stands; answer the referees; and keep the record a CV asks for. Free, for macOS and Windows. Your work stays on your machine." />
+<title>Paper Trail — the all-in-one academic productivity app</title>
+<meta name="description" content="Paper Trail is an all-in-one academic productivity app: write, submit, track, review, apply and keep your record, in one place. Free, for macOS and Windows. Your work stays on your computer." />
 <link rel="icon" href="icon.png" />
-<meta property="og:title" content="Paper Trail — an academic work studio" />
-<meta property="og:description" content="An academic work studio — from the first note to the proofs. Twelve desks for the whole of academic work, not just the writing." />
+<meta property="og:title" content="Paper Trail — the all-in-one academic productivity app" />
+<meta property="og:description" content="Write, submit, track, review, apply and keep your record, in one place. Free. Your work stays on your computer." />
 <meta property="og:image" content="icon.png" />
 <meta name="theme-color" content="#2a4b6b" />
 <style>
@@ -141,53 +141,23 @@
   .stage { display: flex; justify-content: space-between; font-size: 10.5px; color: var(--faint); }
   .meta { font-size: 12.5px; color: var(--muted); border-top: 1px solid var(--line); margin-top: 11px; padding-top: 9px; }
 
-  /* ---------- sections ---------- */
-  section { padding: 66px 0; border-top: 1px solid var(--line); }
-  .sec-head { max-width: 40em; margin-bottom: 34px; }
-  .sec-head p { color: var(--muted); margin-top: 12px; }
-  .kicker { font-size: 13px; letter-spacing: .08em; text-transform: uppercase; color: var(--accent); margin: 0 0 10px; }
+  /* ---------- what it does: six words, six lines ---------- */
+  .does { padding: 26px 22px 70px; }
+  .six { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0 44px; border-top: 1px solid var(--line); }
+  .six div { padding: 20px 0; border-bottom: 1px solid var(--line); }
+  .six h2 { font-size: 23px; margin-bottom: 4px; }
+  .six p { margin: 0; font-size: 15.5px; color: var(--muted); line-height: 1.5; }
+  @media (max-width: 860px) { .six { grid-template-columns: repeat(2, 1fr); } }
+  @media (max-width: 560px) { .six { grid-template-columns: 1fr; } }
+  .yours { margin: 34px 0 0; font-size: 16px; color: var(--muted); }
+  .yours b { color: var(--ink); font-weight: 500; }
 
-  /* the twelve desks */
-  .desks { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
-  .desk { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 17px 18px; }
-  .desk h3 { font-family: var(--sans); font-size: 15.5px; font-weight: 600; margin-bottom: 6px; letter-spacing: 0; }
-  .desk p { font-size: 14.5px; color: var(--muted); margin: 0; line-height: 1.55; }
-  @media (max-width: 900px) { .desks { grid-template-columns: repeat(2, 1fr); } }
-  @media (max-width: 620px) { .desks { grid-template-columns: 1fr; } }
+  /* ---------- download ---------- */
+  .get { text-align: center; padding: 60px 22px 66px; border-top: 1px solid var(--line); }
+  .get .btns { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; margin: 24px 0 16px; }
+  .req { font-size: 14px; color: var(--faint); margin: 0; }
 
-  /* the arc */
-  .arc { display: grid; gap: 18px; }
-  .step { display: grid; grid-template-columns: 168px minmax(0, 1fr); gap: 28px; background: var(--surface);
-          border: 1px solid var(--line); border-radius: var(--radius); padding: 24px 26px; }
-  .step-when { font-family: var(--serif); font-size: 21px; color: var(--accent); }
-  .step-when small { display: block; font-family: var(--sans); font-size: 12px; letter-spacing: .07em;
-                     text-transform: uppercase; color: var(--faint); margin-top: 5px; }
-  .step h3 { margin-bottom: 8px; }
-  .step p { color: var(--muted); margin-bottom: 12px; }
-  .step p:last-child { margin-bottom: 0; }
-  @media (max-width: 780px) { .step { grid-template-columns: 1fr; gap: 12px; } }
-
-  .facts { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-top: 8px; }
-  .fact { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 16px 18px; }
-  .fact b { display: block; font-family: var(--serif); font-size: 27px; font-weight: 500; color: var(--accent); }
-  .fact span { font-size: 13.5px; color: var(--muted); }
-  @media (max-width: 780px) { .facts { grid-template-columns: repeat(2, 1fr); } }
-
-  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; }
-  @media (max-width: 780px) { .two { grid-template-columns: 1fr; } }
-  .panel { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 24px 26px; }
-  .panel h3 { margin-bottom: 10px; }
-  .panel p { color: var(--muted); }
-  .panel ul { margin: 0; padding-left: 1.1em; color: var(--muted); font-size: 15.5px; }
-  .panel li { margin-bottom: 7px; }
-
-  /* download */
-  .get { text-align: center; }
-  .get .btns { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; margin: 26px 0 16px; }
-  .req { font-size: 14px; color: var(--faint); }
-  .req code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 13px; }
-
-  footer { border-top: 1px solid var(--line); padding: 34px 0 54px; color: var(--faint); font-size: 14px; }
+  footer { border-top: 1px solid var(--line); padding: 30px 0 48px; color: var(--faint); font-size: 14px; }
   .foot { display: flex; gap: 18px; flex-wrap: wrap; align-items: center; }
   .foot a { color: var(--muted); }
   .foot .sp { margin-left: auto; }
@@ -214,10 +184,8 @@
       <span class="mark-name"><b>Paper</b> <span>Trail</span></span>
     </a>
     <nav>
-      <a href="#desks">The desks</a>
-      <a href="#arc">A paper's life</a>
-      <a href="#writing">Writing</a>
-      <a href="#privacy">Your data</a>
+      <a href="privacy.html">Privacy</a>
+      <a href="https://github.com/jadamcarter/paper-trail-releases/releases">Release notes</a>
     </nav>
     <a class="btn" href="https://github.com/jadamcarter/paper-trail-releases/releases/latest">Download</a>
   </div>
@@ -229,14 +197,13 @@
 <div class="wrap hero">
   <div class="hero-grid">
     <div>
-      <p class="eyebrow">An academic work studio — from the first note to the proofs</p>
-      <h1>Academic work is not one job. It shouldn't be twelve apps.</h1>
-      <p class="lede">Write the paper, send it where it belongs, know where it stands, answer the referees — and keep the record of everything else a career actually consists of. One studio, twelve desks, your own files.</p>
+      <h1>The all-in-one academic productivity app.</h1>
+      <p class="lede">Everything an academic does, in one place, on your own computer.</p>
       <div class="hero-cta">
         <a class="btn" href="https://github.com/jadamcarter/paper-trail-releases/releases/latest">Download for macOS</a>
-        <a class="btn ghost" href="#desks">See what it does</a>
+        <a class="btn ghost" href="https://github.com/jadamcarter/paper-trail-releases/releases/latest">Download for Windows</a>
       </div>
-      <p class="hero-fine">Free. macOS and Windows. Your work never leaves your computer.</p>
+      <p class="hero-fine">Free. No account.</p>
     </div>
 
     <div class="shot" aria-label="An illustration of the app: a rail of desks beside a paper part-way through review">
@@ -245,12 +212,12 @@
         <div class="rail" aria-hidden="true">
           <b>Desks</b>
           <i>Today</i>
-          <i>Writing <u>4</u></i>
+          <i>Main desk <u>4</u></i>
           <i class="on">In review <u>3</u></i>
-          <i>Owed <u>2</u></i>
-          <i>Reading <u>11</u></i>
+          <i>Comments owed <u>2</u></i>
+          <i>Referee reports <u>1</u></i>
           <i>Grants</i>
-          <i>Editorial</i>
+          <i>Events</i>
           <i>Service</i>
         </div>
         <div class="pane">
@@ -274,156 +241,35 @@
   </div>
 </div>
 
-<!-- ---------------------------------------------------------------- desks -->
-<section id="desks">
-  <div class="wrap">
-    <div class="sec-head">
-      <p class="kicker">The studio</p>
-      <h2>Twelve desks, because the job has twelve parts.</h2>
-      <p>Most tools take the writing seriously and lose interest at "submitted". The parts nobody builds for — the waiting, the reports you owe other people, the committee you sat on in March — are the parts that go missing when the annual review asks. Each desk is one of those parts, and each one tells you what is waiting on you.</p>
-    </div>
-    <div class="desks">
-      <div class="desk"><h3>Today</h3><p>The sentence you walked away from, what arrived while you were gone, and the day's demands worst first. When there is nothing, it steps aside.</p></div>
-      <div class="desk"><h3>Writing</h3><p>Papers in progress — plain Markdown in your own folder, or a working copy anywhere on disk. Word counts against the journal you are aiming at.</p></div>
-      <div class="desk"><h3>Books</h3><p>Longer projects, rendered whole. Chapter word counts, a delivery date, and the publisher you owe it to.</p></div>
-      <div class="desk"><h3>Talks</h3><p>Slide decks written as prose and exported as Beamer, reveal.js, PowerPoint, Slidy, DZSlides or a Tufte handout — each deck linked to the paper it came from.</p></div>
-      <div class="desk"><h3>Reading</h3><p>Everything you haven't read yet, across every paper and every report — ordered by which deadline needs it first.</p></div>
-      <div class="desk"><h3>Plan</h3><p>Where next? Word limits, typical speed and acceptance rates side by side, so choosing a venue is a decision rather than a guess.</p></div>
-      <div class="desk"><h3>In review</h3><p>Everything you have sent out, with the Submitted → Decision trail and how long this journal usually takes.</p></div>
-      <div class="desk"><h3>Owed</h3><p>Referee reports and comments on colleagues' and students' work — the reading other people are waiting on, with the dates you promised.</p></div>
-      <div class="desk"><h3>Editorial</h3><p>The journals and special issues you edit: invitations out, pieces overdue, what is waiting on you rather than on someone else.</p></div>
-      <div class="desk"><h3>Grants</h3><p>Applications you are writing and ones you are waiting to hear about, with the documents each is written in kept alongside.</p></div>
-      <div class="desk"><h3>Service</h3><p>Vivas, tenure letters, committees, the conference you ran. One line as it happens, and by the end of the year the CV section is already written.</p></div>
-      <div class="desk"><h3>Notes</h3><p>A scratch pad that is always there, and a notebook per paper for the plan, the objections and the seminar's pushback.</p></div>
-    </div>
+<div class="wrap does">
+  <div class="six">
+    <div><h2>Write</h2><p>Papers, books and talks, with citations from Zotero.</p></div>
+    <div><h2>Submit</h2><p>What each journal asks for, assembled for you.</p></div>
+    <div><h2>Track</h2><p>Where every submission stands, checked for you.</p></div>
+    <div><h2>Review</h2><p>The reports, comments and letters you owe.</p></div>
+    <div><h2>Apply</h2><p>Grant applications and funders' deadlines.</p></div>
+    <div><h2>Record</h2><p>Your year, written down as it happens.</p></div>
   </div>
-</section>
+  <p class="yours"><b>Your work stays on your computer.</b> No server holds your papers. <a href="privacy.html">Privacy notice</a></p>
+</div>
 
-<!-- ------------------------------------------------------------------ arc -->
-<section id="arc">
-  <div class="wrap">
-    <div class="sec-head">
-      <p class="kicker">A paper's life</p>
-      <h2>From the first note to the proofs.</h2>
-      <p>The same paper, all the way through. Nothing is re-typed at the hand-offs, because there are no hand-offs.</p>
-    </div>
-
-    <div class="arc">
-      <div class="step" id="writing">
-        <div class="step-when">Write it<small>the months nobody sees</small></div>
-        <div>
-          <h3>An editor that knows what a paper is</h3>
-          <p>Plain Markdown files in your own folder — nothing locked in a database, nothing that stops opening if this app does. Type <code>@</code> to cite straight from your Zotero library. Cut a paragraph you can't quite bin and it waits in a drawer beside the paper. Bring a manuscript over from Word and its pictures come with it.</p>
-          <p>Sixteen looks for the writing surface, from a plain sheet to a green phosphor terminal; a typewriter mode; an outline rail; find-and-replace that leaves your hands where they are; and hourly snapshots of every paper, so "what did that paragraph say yesterday" has an answer.</p>
-        </div>
-      </div>
-
-      <div class="step">
-        <div class="step-when">Send it<small>one afternoon, done properly</small></div>
-        <div>
-          <h3>The submission pack, assembled for you</h3>
-          <p>Pick the journal and the app puts together what that journal actually asks for: the anonymised manuscript in each required format, a separate title page, the house citation style, and the publisher's own LaTeX class where one exists. It checks your abstract and word count against the journal's own stated limits before you go near the portal.</p>
-          <p>It knows the house style of <strong>54 journals</strong>. Exports to PDF, Word, HTML, LaTeX and PowerPoint, and twelve typeset looks of its own for the copy you read yourself.</p>
-        </div>
-      </div>
-
-      <div class="step">
-        <div class="step-when">Then wait<small>the bit that eats your attention</small></div>
-        <div>
-          <h3>It checks the portals so you stop checking them</h3>
-          <p>Paper Trail signs in to the journal's system and reads the status itself, quietly, through the day. You are told when something changes — not invited to go and look. It reads ScholarOne and Editorial Manager sites, and journals that publish no status at all can be tracked by hand.</p>
-          <p>Every paper keeps a trail of what happened and when, so three weeks of silence looks like three weeks of silence — and beside it, how long this journal usually takes. Your logins are kept in the system Keychain and used nowhere else.</p>
-        </div>
-      </div>
-
-      <div class="step">
-        <div class="step-when">Revise it<small>where the real work is</small></div>
-        <div>
-          <h3>A desk for the revision</h3>
-          <p>The referees' points become a checklist you answer one at a time, so nothing is quietly skipped. It keeps the version you submitted alongside the one you are writing, and builds the "changes marked" copy the journal asks for — the document that is a chore to make by hand and obvious when it is missing.</p>
-          <p>When the reply is written, the response-to-referees letter is assembled from the answers you already gave.</p>
-        </div>
-      </div>
-
-      <div class="step">
-        <div class="step-when">Keep it<small>what a career is made of</small></div>
-        <div>
-          <h3>The record, written as it happens</h3>
-          <p>Published papers keep their citation counts, checked against open indexes. Every referee report, viva, tenure letter, committee and conference goes down in one line at the time — and at the end of the year the section of the annual review that normally takes an afternoon of archaeology is already written.</p>
-        </div>
-      </div>
-    </div>
+<div class="get" id="get">
+  <h2>Get Paper Trail</h2>
+  <div class="btns">
+    <a class="btn" href="https://github.com/jadamcarter/paper-trail-releases/releases/latest">Download for macOS</a>
+    <a class="btn ghost" href="https://github.com/jadamcarter/paper-trail-releases/releases/latest">Download for Windows</a>
   </div>
-</section>
-
-<!-- -------------------------------------------------------------- numbers -->
-<section>
-  <div class="wrap">
-    <div class="facts">
-      <div class="fact"><b>54</b><span>journals whose house style it knows — formats, limits, citation style, the class file</span></div>
-      <div class="fact"><b>5</b><span>export formats: PDF, Word, HTML, LaTeX, PowerPoint</span></div>
-      <div class="fact"><b>12</b><span>typeset looks for your own copy, on top of every journal's own</span></div>
-      <div class="fact"><b>0</b><span>of your papers that leave your computer</span></div>
-    </div>
-  </div>
-</section>
-
-<!-- -------------------------------------------------------------- privacy -->
-<section id="privacy">
-  <div class="wrap">
-    <div class="sec-head">
-      <p class="kicker">Your data</p>
-      <h2>It is your work, on your machine.</h2>
-    </div>
-    <div class="two">
-      <div class="panel">
-        <h3>Where things live</h3>
-        <ul>
-          <li>Your drafts are plain Markdown files in your own folder. Open them in anything; delete this app and they are still there.</li>
-          <li>Everything the app tracks sits in one readable file on your disk. If you keep it in iCloud Drive, your own Macs sync it; nobody else's does.</li>
-          <li>Journal logins go in the system Keychain, encrypted by the OS, and are used only to sign in to that journal.</li>
-          <li>There is no account, no sign-up and no server holding your papers.</li>
-        </ul>
-      </div>
-      <div class="panel">
-        <h3>What leaves, and when</h3>
-        <ul>
-          <li>Signing in to a journal talks to that journal. Looking up a DOI talks to the open citation indexes. Nothing else goes out on its own.</li>
-          <li>Optionally, you can back your drafts up to a private GitHub repository of your own — off unless you set it up.</li>
-          <li>Optionally, you can contribute one anonymous record when a paper reaches a decision, so figures like "median days to first decision" come from real submissions rather than folklore. Off by default; it carries no name, no title and no manuscript ID.</li>
-        </ul>
-        <p style="margin:14px 0 0"><a href="privacy.html">The full privacy notice →</a></p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ------------------------------------------------------------- download -->
-<section id="get">
-  <div class="wrap get">
-    <h2>Get Paper Trail</h2>
-    <p style="color:var(--muted);max-width:32em;margin:14px auto 0">Free, and there is nothing to sign up for. It updates itself when there is something worth updating to.</p>
-    <div class="btns">
-      <a class="btn" href="https://github.com/jadamcarter/paper-trail-releases/releases/latest">Download for macOS</a>
-      <a class="btn ghost" href="https://github.com/jadamcarter/paper-trail-releases/releases/latest">Download for Windows</a>
-    </div>
-    <p class="req">
-      macOS 12 or later, Apple silicon and Intel in one download · Windows 10 or later.<br />
-      Exporting to PDF needs <a href="https://pandoc.org/installing.html">pandoc</a> and a LaTeX engine; the app will tell you if either is missing.<br />
-      Citing from your library needs <a href="https://www.zotero.org/">Zotero</a> with <a href="https://retorque.re/zotero-better-bibtex/">Better BibTeX</a>.
-    </p>
-  </div>
-</section>
+  <p class="req">macOS 12 or later · Windows 10 or later</p>
+</div>
 
 </main>
 
 <footer>
   <div class="wrap foot">
-    <span>Paper Trail — an academic work studio.</span>
+    <span>Paper Trail</span>
     <a href="privacy.html">Privacy</a>
     <a href="https://github.com/jadamcarter/paper-trail-releases/releases">Release notes</a>
     <a href="https://github.com/jadamcarter/paper-trail-releases/issues">Report a problem</a>
-    <span class="sp">Made for people who would rather be writing.</span>
   </div>
 </footer>
 
